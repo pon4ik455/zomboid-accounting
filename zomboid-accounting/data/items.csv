@@ -1,8 +1,0 @@
-ID,Name,Type,Condition,Amount
-1,Hammer,Tool,Mint,10
-2,Nails,Fasteners,Good,450
-2,Nails,Fasteners,Bad,100
-3,Water Bottle,Supply,Good,25
-4,Canned Food,Food,Average,60
-5,First Aid Kit,Medical,Mint,5
-6,Flashlight,Tool,Bad,3
