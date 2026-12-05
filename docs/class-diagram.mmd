@@ -1,0 +1,27 @@
+classDiagram
+    class Item {
+        +int id
+        +str name
+        +str type
+        +str condition
+        +int amount
+        +from_row(row) Item
+    }
+    class ItemRepository {
+        <<interface>>
+        +get_page(page, page_size)
+        +get_by_id(item_id)
+        +search_by_name(name)
+        +condition_percentages(name)
+    }
+    class CsvItemRepository {
+        -Path file_path
+        -List~Item~ items
+        +get_page(page, page_size) List~Item~
+        +get_by_id(item_id) Item
+        +search_by_id(item_id) List~Item~
+        +search_by_name(name) List~Item~
+        +condition_percentages(name) Dict
+    }
+    CsvItemRepository ..|> ItemRepository
+    CsvItemRepository "1" o-- "*" Item
